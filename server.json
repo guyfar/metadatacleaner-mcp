@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.metadatacleaner/mcp",
+  "title": "MetadataCleaner — Lossless Metadata & C2PA Scrubber",
+  "description": "Inspect and losslessly remove EXIF, GPS, XMP, IPTC, C2PA Content Credentials, AI prompts, and PDF/Office metadata across 8 formats in stateless edge RAM.",
+  "version": "1.0.0",
+  "websiteUrl": "https://metadatacleaner.org/developers",
+  "repository": {
+    "url": "https://github.com/guyfar/metadatacleaner-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://metadatacleaner.org/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (format: Bearer sk_...) from https://metadatacleaner.org/settings/apikeys",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
